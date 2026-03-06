@@ -50,44 +50,44 @@ export default function AnalyticsPage() {
   const csatScore = "92%"; // Placeholder - would use sentimentTrend data
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 relative">
+    <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-black relative">
       {/* Animated background elements */}
-      <div className="absolute top-20 left-20 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl animate-pulse"></div>
-      <div className="absolute bottom-20 right-20 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
-      <div className="absolute top-1/3 right-1/4 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl animate-pulse delay-500"></div>
+      <div className="absolute top-20 left-20 w-72 h-72 bg-[#FF3B3B]/10 rounded-full blur-3xl animate-pulse"></div>
+      <div className="absolute bottom-20 right-20 w-96 h-96 bg-[#FF5A5A]/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
+      <div className="absolute top-1/3 right-1/4 w-64 h-64 bg-[#FF3B3B]/10 rounded-full blur-3xl animate-pulse delay-500"></div>
 
       <div className="relative z-10 p-4 sm:p-6 md:p-8">
         {/* Header */}
         <div className="mb-6 sm:mb-8 md:mb-12 text-center">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 bg-clip-text text-transparent mb-3 sm:mb-4 px-4">
-            TaskFlow AI Digital FTE Analytics
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-[#FFFFFF] via-[#FF5A5A] to-[#FF3B3B] bg-clip-text text-transparent mb-3 sm:mb-4 px-4">
+            Apex Support Digital FTE Analytics
           </h1>
-          <p className="text-sm sm:text-base md:text-lg text-slate-400 max-w-2xl mx-auto px-4">
+          <p className="text-sm sm:text-base md:text-lg text-[#F5F5F5] max-w-2xl mx-auto px-4">
             24/7 AI Customer Success Performance & Business Impact Metrics
           </p>
         </div>
 
         {/* Key Metrics */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 mb-6 sm:mb-8 md:mb-12 px-2">
-          <div className="group bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
-            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-cyan-500/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
+          <div className="group bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:shadow-[#FF3B3B]/20 hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
+            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-[#FF3B3B]/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
             <div className="relative z-10">
               <div className="flex items-center justify-between mb-3 sm:mb-4">
-                <div className="p-2 sm:p-3 rounded-full bg-cyan-500/20 backdrop-blur-sm border border-cyan-500/30">
-                  <BarChart3 className="w-5 h-5 sm:w-6 sm:h-6 text-cyan-400" />
+                <div className="p-2 sm:p-3 rounded-full bg-[#FF3B3B]/20 backdrop-blur-sm border border-[#FF3B3B]/30">
+                  <BarChart3 className="w-5 h-5 sm:w-6 sm:h-6 text-[#FF5A5A]" />
                 </div>
-                <span className="text-xs text-cyan-400 bg-cyan-500/20 px-2 sm:px-3 py-1 rounded-full font-medium border border-cyan-500/30">
+                <span className="text-xs text-[#FF5A5A] bg-[#FF3B3B]/20 px-2 sm:px-3 py-1 rounded-full font-medium border border-[#FF3B3B]/30">
                   +12%
                 </span>
               </div>
-              <p className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent mb-1 sm:mb-2">
+              <p className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-[#FF5A5A] to-[#FF3B3B] bg-clip-text text-transparent mb-1 sm:mb-2">
                 {totalConversations.toLocaleString()}
               </p>
-              <p className="text-xs sm:text-sm text-slate-400">Total Conversations</p>
+              <p className="text-xs sm:text-sm text-[#F5F5F5]">Total Conversations</p>
             </div>
           </div>
 
-          <div className="group bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
+          <div className="group bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:shadow-[#FF5A5A]/20 hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
             <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-green-500/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
             <div className="relative z-10">
               <div className="flex items-center justify-between mb-3 sm:mb-4">
@@ -101,11 +101,11 @@ export default function AnalyticsPage() {
               <p className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent mb-1 sm:mb-2">
                 {csatScore}
               </p>
-              <p className="text-xs sm:text-sm text-slate-400">CSAT Score</p>
+              <p className="text-xs sm:text-sm text-[#F5F5F5]">CSAT Score</p>
             </div>
           </div>
 
-          <div className="group bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
+          <div className="group bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:shadow-[#FF3B3B]/20 hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
             <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-orange-500/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
             <div className="relative z-10">
               <div className="flex items-center justify-between mb-3 sm:mb-4">
@@ -119,25 +119,25 @@ export default function AnalyticsPage() {
               <p className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent mb-1 sm:mb-2">
                 {avgResponseTime}
               </p>
-              <p className="text-xs sm:text-sm text-slate-400">Avg Response Time</p>
+              <p className="text-xs sm:text-sm text-[#F5F5F5]">Avg Response Time</p>
             </div>
           </div>
 
-          <div className="group bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
-            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-purple-500/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
+          <div className="group bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 hover:shadow-2xl hover:shadow-[#FF5A5A]/20 hover:scale-[1.02] transition-all duration-300 relative overflow-hidden">
+            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-[#FF5A5A]/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
             <div className="relative z-10">
               <div className="flex items-center justify-between mb-3 sm:mb-4">
-                <div className="p-2 sm:p-3 rounded-full bg-purple-500/20 backdrop-blur-sm border border-purple-500/30">
-                  <Target className="w-5 h-5 sm:w-6 sm:h-6 text-purple-400" />
+                <div className="p-2 sm:p-3 rounded-full bg-[#FF5A5A]/20 backdrop-blur-sm border border-[#FF5A5A]/30">
+                  <Target className="w-5 h-5 sm:w-6 sm:h-6 text-[#FF5A5A]" />
                 </div>
-                <span className="text-xs text-purple-400 bg-purple-500/20 px-2 sm:px-3 py-1 rounded-full font-medium border border-purple-500/30">
+                <span className="text-xs text-[#FF5A5A] bg-[#FF5A5A]/20 px-2 sm:px-3 py-1 rounded-full font-medium border border-[#FF5A5A]/30">
                   +3%
                 </span>
               </div>
-              <p className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-1 sm:mb-2">
+              <p className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-[#FF5A5A] to-[#FF3B3B] bg-clip-text text-transparent mb-1 sm:mb-2">
                 {resolutionRate.toFixed(0)}%
               </p>
-              <p className="text-xs sm:text-sm text-slate-400">Resolution Rate</p>
+              <p className="text-xs sm:text-sm text-[#F5F5F5]">Resolution Rate</p>
             </div>
           </div>
         </div>
@@ -145,28 +145,28 @@ export default function AnalyticsPage() {
         {/* Charts Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 md:mb-12 px-2">
           {/* Ticket Volume Trend */}
-          <div className="group bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 hover:shadow-xl transition-all duration-300 relative overflow-hidden">
-            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-blue-500/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
+          <div className="group bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 hover:shadow-xl hover:shadow-[#FF3B3B]/20 transition-all duration-300 relative overflow-hidden">
+            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-[#FF3B3B]/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
             <div className="relative z-10">
               <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6">
-                <div className="p-1.5 sm:p-2 rounded-full bg-blue-500/20 backdrop-blur-sm border border-blue-500/30">
-                  <BarChart3 className="w-4 h-4 sm:w-5 sm:h-5 text-blue-400" />
+                <div className="p-1.5 sm:p-2 rounded-full bg-[#FF3B3B]/20 backdrop-blur-sm border border-[#FF3B3B]/30">
+                  <BarChart3 className="w-4 h-4 sm:w-5 sm:h-5 text-[#FF5A5A]" />
                 </div>
-                <h3 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-slate-100 to-slate-300 bg-clip-text text-transparent">
+                <h3 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-[#FFFFFF] to-[#FF5A5A] bg-clip-text text-transparent">
                   Ticket Volume Trend
                 </h3>
               </div>
-              <div className="h-64 sm:h-72 md:h-80 flex items-center justify-center border border-slate-700 rounded-xl bg-gradient-to-br from-slate-800/50 to-slate-900/50 backdrop-blur-sm p-2 sm:p-3 md:p-4">
+              <div className="h-64 sm:h-72 md:h-80 flex items-center justify-center border border-gray-700 rounded-xl bg-gradient-to-br from-gray-800/50 to-black/50 backdrop-blur-sm p-2 sm:p-3 md:p-4">
                 {loading ? (
                   <div className="text-center">
-                    <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-500 mx-auto mb-3"></div>
-                    <p className="text-slate-500">Loading data...</p>
+                    <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[#FF3B3B] mx-auto mb-3"></div>
+                    <p className="text-[#F5F5F5]">Loading data...</p>
                   </div>
                 ) : error ? (
                   <div className="text-center">
-                    <TrendingUp className="w-12 h-12 text-slate-600 mx-auto mb-3" />
-                    <p className="text-slate-500">Failed to load data</p>
-                    <p className="text-sm text-slate-600 mt-1">{error}</p>
+                    <TrendingUp className="w-12 h-12 text-gray-600 mx-auto mb-3" />
+                    <p className="text-[#F5F5F5]">Failed to load data</p>
+                    <p className="text-sm text-gray-500 mt-1">{error}</p>
                   </div>
                 ) : analyticsData?.ticketVolume && analyticsData.ticketVolume.length > 0 ? (
                   <ResponsiveContainer width="100%" height="100%">
@@ -177,17 +177,17 @@ export default function AnalyticsPage() {
                       <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
                       <XAxis
                         dataKey="date"
-                        tick={{ fill: '#9CA3AF', fontSize: 10 }}
+                        tick={{ fill: '#F5F5F5', fontSize: 10 }}
                         tickFormatter={(value) => new Date(value).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
                       />
                       <YAxis
-                        tick={{ fill: '#9CA3AF', fontSize: 10 }}
+                        tick={{ fill: '#F5F5F5', fontSize: 10 }}
                         tickCount={5}
                       />
                       <Tooltip
                         contentStyle={{
-                          backgroundColor: '#1e293b',
-                          borderColor: '#334155',
+                          backgroundColor: '#1f2937',
+                          borderColor: '#4b5563',
                           borderRadius: '0.5rem',
                           color: '#f8fafc'
                         }}
@@ -201,22 +201,22 @@ export default function AnalyticsPage() {
                         radius={[4, 4, 0, 0]}
                       >
                         {analyticsData.ticketVolume.map((entry, index) => (
-                          <Cell key={`cell-${index}`} fill="#0ea5e9" />
+                          <Cell key={`cell-${index}`} fill="#FF3B3B" />
                         ))}
                       </Bar>
                       <defs>
                         <linearGradient id="colorGradient" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#0ea5e9" stopOpacity={0.8}/>
-                          <stop offset="95%" stopColor="#0284c7" stopOpacity={0.1}/>
+                          <stop offset="5%" stopColor="#FF3B3B" stopOpacity={0.8}/>
+                          <stop offset="95%" stopColor="#FF5A5A" stopOpacity={0.1}/>
                         </linearGradient>
                       </defs>
                     </BarChart>
                   </ResponsiveContainer>
                 ) : (
                   <div className="text-center">
-                    <TrendingUp className="w-12 h-12 text-slate-600 mx-auto mb-3" />
-                    <p className="text-slate-500">No data available</p>
-                    <p className="text-sm text-slate-600 mt-1">Start receiving tickets to see trends</p>
+                    <TrendingUp className="w-12 h-12 text-gray-600 mx-auto mb-3" />
+                    <p className="text-[#F5F5F5]">No data available</p>
+                    <p className="text-sm text-gray-500 mt-1">Start receiving tickets to see trends</p>
                   </div>
                 )}
               </div>
@@ -224,28 +224,28 @@ export default function AnalyticsPage() {
           </div>
 
           {/* Channel Distribution */}
-          <div className="group bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 hover:shadow-xl transition-all duration-300 relative overflow-hidden">
-            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-pink-500/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
+          <div className="group bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 hover:shadow-xl hover:shadow-[#FF5A5A]/20 transition-all duration-300 relative overflow-hidden">
+            <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-[#FF5A5A]/10 group-hover:scale-150 group-hover:opacity-20 transition-all duration-1000"></div>
             <div className="relative z-10">
               <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6">
-                <div className="p-1.5 sm:p-2 rounded-full bg-pink-500/20 backdrop-blur-sm border border-pink-500/30">
-                  <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 text-pink-400" />
+                <div className="p-1.5 sm:p-2 rounded-full bg-[#FF5A5A]/20 backdrop-blur-sm border border-[#FF5A5A]/30">
+                  <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 text-[#FF5A5A]" />
                 </div>
-                <h3 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-slate-100 to-slate-300 bg-clip-text text-transparent">
+                <h3 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-[#FFFFFF] to-[#FF5A5A] bg-clip-text text-transparent">
                   Channel Distribution
                 </h3>
               </div>
-              <div className="h-64 sm:h-72 md:h-80 flex items-center justify-center border border-slate-700 rounded-xl bg-gradient-to-br from-slate-800/50 to-slate-900/50 backdrop-blur-sm p-2 sm:p-3 md:p-4">
+              <div className="h-64 sm:h-72 md:h-80 flex items-center justify-center border border-gray-700 rounded-xl bg-gradient-to-br from-gray-800/50 to-black/50 backdrop-blur-sm p-2 sm:p-3 md:p-4">
                 {loading ? (
                   <div className="text-center">
-                    <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-pink-500 mx-auto mb-3"></div>
-                    <p className="text-slate-500">Loading data...</p>
+                    <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[#FF5A5A] mx-auto mb-3"></div>
+                    <p className="text-[#F5F5F5]">Loading data...</p>
                   </div>
                 ) : error ? (
                   <div className="text-center">
-                    <MessageSquare className="w-12 h-12 text-slate-600 mx-auto mb-3" />
-                    <p className="text-slate-500">Failed to load data</p>
-                    <p className="text-sm text-slate-600 mt-1">{error}</p>
+                    <MessageSquare className="w-12 h-12 text-gray-600 mx-auto mb-3" />
+                    <p className="text-[#F5F5F5]">Failed to load data</p>
+                    <p className="text-sm text-gray-500 mt-1">{error}</p>
                   </div>
                 ) : (
                   <ResponsiveContainer width="100%" height="100%">
@@ -270,8 +270,8 @@ export default function AnalyticsPage() {
                       </Pie>
                       <Tooltip
                         contentStyle={{
-                          backgroundColor: '#1e293b',
-                          borderColor: '#334155',
+                          backgroundColor: '#1f2937',
+                          borderColor: '#4b5563',
                           borderRadius: '0.5rem',
                           color: '#f8fafc'
                         }}
@@ -290,12 +290,12 @@ export default function AnalyticsPage() {
         </div>
 
         {/* Channel Performance */}
-        <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6 mx-2">
+        <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6 mx-2">
           <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6">
-            <div className="p-1.5 sm:p-2 rounded-full bg-gradient-to-r from-indigo-500/20 to-purple-500/20 backdrop-blur-sm border border-indigo-500/30">
-              <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 text-indigo-400" />
+            <div className="p-1.5 sm:p-2 rounded-full bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 backdrop-blur-sm border border-[#FF3B3B]/30">
+              <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 text-[#FF5A5A]" />
             </div>
-            <h3 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-slate-100 to-slate-300 bg-clip-text text-transparent">
+            <h3 className="text-base sm:text-lg md:text-xl font-bold bg-gradient-to-r from-[#FFFFFF] to-[#FF5A5A] bg-clip-text text-transparent">
               Channel Performance
             </h3>
           </div>
@@ -317,20 +317,20 @@ export default function AnalyticsPage() {
                 return (
                   <div
                     key={channel}
-                    className="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-0 p-3 sm:p-4 md:p-5 rounded-xl bg-slate-800/30 border border-slate-700 opacity-70"
+                    className="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-0 p-3 sm:p-4 md:p-5 rounded-xl bg-gray-800/30 border border-gray-700 opacity-70"
                   >
                     <div className="flex items-center gap-3 sm:gap-4">
-                      <div className="p-2 sm:p-3 rounded-full bg-gradient-to-br from-slate-600/20 to-slate-500/20 backdrop-blur-sm border-2 border-slate-700">
-                        <MessageSquare className="w-5 h-5 sm:w-6 sm:h-6 text-slate-500" />
+                      <div className="p-2 sm:p-3 rounded-full bg-gradient-to-br from-gray-600/20 to-gray-500/20 backdrop-blur-sm border-2 border-gray-700">
+                        <MessageSquare className="w-5 h-5 sm:w-6 sm:h-6 text-gray-500" />
                       </div>
                       <div>
-                        <p className="text-slate-500 font-semibold text-base sm:text-lg capitalize">{channel}</p>
-                        <p className="text-xs sm:text-sm text-slate-600">No tickets yet</p>
+                        <p className="text-gray-500 font-semibold text-base sm:text-lg capitalize">{channel}</p>
+                        <p className="text-xs sm:text-sm text-gray-600">No tickets yet</p>
                       </div>
                     </div>
                     <div className="text-left sm:text-right ml-11 sm:ml-0">
-                      <p className="text-slate-500 font-bold text-base sm:text-lg">-</p>
-                      <p className="text-xs sm:text-sm text-slate-600 font-medium">Avg response</p>
+                      <p className="text-gray-500 font-bold text-base sm:text-lg">-</p>
+                      <p className="text-xs sm:text-sm text-gray-600 font-medium">Avg response</p>
                     </div>
                   </div>
                 );
@@ -338,20 +338,20 @@ export default function AnalyticsPage() {
                 return (
                   <div
                     key={channel}
-                    className="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-0 p-3 sm:p-4 md:p-5 rounded-xl bg-slate-800/50 border border-slate-700 hover:border-cyan-500/30 hover:bg-slate-800/70 transition-all duration-300"
+                    className="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-0 p-3 sm:p-4 md:p-5 rounded-xl bg-gray-800/50 border border-gray-700 hover:border-[#FF3B3B]/30 hover:bg-gray-800/70 transition-all duration-300"
                   >
                     <div className="flex items-center gap-3 sm:gap-4">
-                      <div className={`p-2 sm:p-3 rounded-full bg-gradient-to-br ${color} backdrop-blur-sm border-2 border-slate-600 group-hover:scale-110 transition-transform duration-300`}>
-                        <MessageSquare className="w-5 h-5 sm:w-6 sm:h-6 text-slate-300" />
+                      <div className={`p-2 sm:p-3 rounded-full bg-gradient-to-br ${color} backdrop-blur-sm border-2 border-gray-600 group-hover:scale-110 transition-transform duration-300`}>
+                        <MessageSquare className="w-5 h-5 sm:w-6 sm:h-6 text-[#F5F5F5]" />
                       </div>
                       <div>
-                        <p className="text-slate-200 font-semibold text-base sm:text-lg capitalize">{channel}</p>
-                        <p className="text-xs sm:text-sm text-slate-500">{count} tickets processed</p>
+                        <p className="text-[#FFFFFF] font-semibold text-base sm:text-lg capitalize">{channel}</p>
+                        <p className="text-xs sm:text-sm text-[#F5F5F5]">{count} tickets processed</p>
                       </div>
                     </div>
                     <div className="text-left sm:text-right ml-11 sm:ml-0">
-                      <p className="text-slate-200 font-bold text-base sm:text-lg">{responseTime}</p>
-                      <p className="text-xs sm:text-sm text-slate-400 font-medium">Avg response</p>
+                      <p className="text-[#FFFFFF] font-bold text-base sm:text-lg">{responseTime}</p>
+                      <p className="text-xs sm:text-sm text-[#F5F5F5] font-medium">Avg response</p>
                     </div>
                   </div>
                 );
@@ -361,32 +361,32 @@ export default function AnalyticsPage() {
         </div>
 
         {/* Beautiful Footer */}
-        <div className="max-w-6xl mx-auto mt-20 pt-12 border-t border-slate-700">
+        <div className="max-w-6xl mx-auto mt-20 pt-12 border-t border-gray-800">
           <div className="text-center">
-            <div className="inline-flex items-center gap-3 mb-6 px-6 py-3 rounded-full bg-gradient-to-r from-slate-800 to-slate-900 border border-slate-600 hover:shadow-2xl hover:shadow-cyan-500/20 transition-all duration-300">
-              <div className="p-2 rounded-full bg-gradient-to-r from-cyan-500/20 to-blue-500/20 border border-cyan-500/30 hover:scale-110 transition-transform duration-300">
-                <BarChart3 className="w-5 h-5 text-cyan-400" />
+            <div className="inline-flex items-center gap-3 mb-6 px-6 py-3 rounded-full bg-gradient-to-r from-gray-900 to-black border border-[#FF3B3B]/30 hover:shadow-2xl hover:shadow-[#FF3B3B]/20 transition-all duration-300">
+              <div className="p-2 rounded-full bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 border border-[#FF3B3B]/30 hover:scale-110 transition-transform duration-300">
+                <BarChart3 className="w-5 h-5 text-[#FF5A5A]" />
               </div>
-              <span className="text-slate-200 text-lg font-semibold hover:text-cyan-400 transition-colors">Business Intelligence Analytics</span>
+              <span className="text-[#FFFFFF] text-lg font-semibold hover:text-[#FF5A5A] transition-colors">Business Intelligence Analytics</span>
             </div>
 
-            <p className="text-slate-400 text-sm max-w-2xl mx-auto mb-8 hover:text-slate-300 transition-colors">
+            <p className="text-[#F5F5F5] text-sm max-w-2xl mx-auto mb-8 hover:text-[#FFFFFF] transition-colors">
               Advanced analytics for data-driven customer success decisions. Real-time insights for operational excellence.
             </p>
 
-            <div className="flex flex-wrap justify-center gap-8 text-xs text-slate-500 mb-8">
-              <span className="hover:text-cyan-400 hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-cyan-400/50 pb-1">Performance Metrics</span>
-              <span className="hover:text-blue-400 hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-blue-400/50 pb-1">Channel Insights</span>
-              <span className="hover:text-purple-400 hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-purple-400/50 pb-1">Trend Analysis</span>
-              <span className="hover:text-emerald-400 hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-emerald-400/50 pb-1">Business Intelligence</span>
-              <span className="hover:text-amber-400 hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-amber-400/50 pb-1">Data Visualization</span>
+            <div className="flex flex-wrap justify-center gap-8 text-xs text-[#F5F5F5] mb-8">
+              <span className="hover:text-[#FF5A5A] hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-[#FF5A5A]/50 pb-1">Performance Metrics</span>
+              <span className="hover:text-[#FF5A5A] hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-[#FF5A5A]/50 pb-1">Channel Insights</span>
+              <span className="hover:text-[#FF5A5A] hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-[#FF5A5A]/50 pb-1">Trend Analysis</span>
+              <span className="hover:text-[#FF5A5A] hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-[#FF5A5A]/50 pb-1">Business Intelligence</span>
+              <span className="hover:text-[#FF5A5A] hover:scale-110 transition-all duration-300 cursor-pointer border-b border-transparent hover:border-[#FF5A5A]/50 pb-1">Data Visualization</span>
             </div>
 
-            <div className="border-t border-slate-700 pt-8">
-              <p className="text-slate-500 text-sm hover:text-slate-400 transition-colors">
-                © 2026 TaskFlow AI Analytics Dashboard. Built for the CRM Digital FTE Factory Final Hackathon 5.
+            <div className="border-t border-gray-800 pt-8">
+              <p className="text-[#F5F5F5] text-sm hover:text-[#FFFFFF] transition-colors">
+                © 2026 Apex Support Analytics Dashboard. Built for the CRM Digital FTE Factory Final Hackathon 5.
               </p>
-              <p className="text-slate-600 text-xs mt-2 hover:text-slate-500 transition-colors">
+              <p className="text-gray-600 text-xs mt-2 hover:text-[#F5F5F5] transition-colors">
                 Transforming customer data into strategic business insights.
               </p>
             </div>

@@ -34,7 +34,7 @@ const hoverColors = {
 export function StatsCard({ title, value, icon, trend, color }: StatsCardProps) {
   return (
     <div className={cn(
-      "bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 p-6 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 group relative overflow-hidden",
+      "bg-gradient-to-br from-gray-900/80 to-black rounded-2xl border border-[#FF3B3B]/30 p-6 hover:shadow-2xl hover:shadow-[#FF3B3B]/20 hover:scale-[1.02] transition-all duration-300 group relative overflow-hidden",
       colorClasses[color],
       hoverColors[color]
     )}>
@@ -44,7 +44,7 @@ export function StatsCard({ title, value, icon, trend, color }: StatsCardProps) 
 
       <div className="relative z-10">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="text-sm font-medium text-slate-300">{title}</h3>
+          <h3 className="text-sm font-medium text-[#F5F5F5]">{title}</h3>
           <div className={cn(
             "p-3 rounded-full bg-white/10 backdrop-blur-sm border-2",
             color === "amber" ? "border-amber-500/30" :
@@ -59,10 +59,10 @@ export function StatsCard({ title, value, icon, trend, color }: StatsCardProps) 
           </div>
         </div>
         <div className="space-y-1">
-          <p className="text-4xl font-bold bg-gradient-to-r from-slate-100 to-slate-300 bg-clip-text text-transparent">
+          <p className="text-4xl font-bold bg-gradient-to-r from-[#FFFFFF] to-[#F5F5F5] bg-clip-text text-transparent">
             {value}
           </p>
-          <p className="text-sm text-slate-400 font-medium">{trend}</p>
+          <p className="text-sm text-[#F5F5F5] font-medium">{trend}</p>
         </div>
       </div>
     </div>

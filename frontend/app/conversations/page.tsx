@@ -188,7 +188,7 @@ export default function ConversationsPage() {
       case 'resolved': return 'text-green-400 bg-green-500/20';
       case 'open': return 'text-blue-400 bg-blue-500/20';
       case 'escalated': return 'text-orange-400 bg-orange-500/20';
-      default: return 'text-slate-400 bg-slate-600/20';
+      default: return 'text-[#F5F5F5] bg-gray-600/20';
     }
   };
 
@@ -199,18 +199,18 @@ export default function ConversationsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 relative">
+    <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-black relative">
       {/* Animated background */}
-      <div className="absolute top-20 left-10 w-80 h-80 bg-purple-500/5 rounded-full blur-3xl animate-pulse"></div>
-      <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/5 rounded-full blur-3xl animate-pulse delay-1000"></div>
+      <div className="absolute top-20 left-10 w-80 h-80 bg-[#FF3B3B]/5 rounded-full blur-3xl animate-pulse"></div>
+      <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF5A5A]/5 rounded-full blur-3xl animate-pulse delay-1000"></div>
 
       <div className="relative z-10 p-4 sm:p-6 md:p-8">
         {/* Header */}
         <div className="mb-6 sm:mb-8 text-center">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 bg-clip-text text-transparent mb-3 sm:mb-4 px-4">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-[#FFFFFF] via-[#FF5A5A] to-[#FF3B3B] bg-clip-text text-transparent mb-3 sm:mb-4 px-4">
             Customer Conversations
           </h1>
-          <p className="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto px-4">
+          <p className="text-sm sm:text-base text-[#F5F5F5] max-w-2xl mx-auto px-4">
             View complete conversation history between customers and AI support agents
           </p>
         </div>
@@ -218,17 +218,17 @@ export default function ConversationsPage() {
         <div className="flex flex-col lg:flex-row gap-4 sm:gap-6">
           {/* Conversation List Sidebar */}
           <div className="lg:w-1/3">
-            <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 p-4 sm:p-5 md:p-6">
+            <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 p-4 sm:p-5 md:p-6">
               {/* Search and Filter */}
               <div className="mb-4 sm:mb-6">
                 <div className="relative">
-                  <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-slate-500" />
+                  <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-[#F5F5F5]" />
                   <input
                     type="text"
                     placeholder="Search customers..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2 text-sm sm:text-base bg-slate-800/50 border border-slate-600 rounded-lg text-slate-200 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50"
+                    className="w-full pl-10 pr-4 py-2 text-sm sm:text-base bg-gray-800/50 border border-gray-700 rounded-lg text-[#FFFFFF] placeholder-[#F5F5F5] focus:outline-none focus:ring-2 focus:ring-[#FF3B3B]/50 focus:border-[#FF3B3B]/50"
                   />
                 </div>
               </div>
@@ -243,8 +243,8 @@ export default function ConversationsPage() {
                         ? status === 'resolved' ? 'bg-green-500/20 border border-green-500/50 text-green-400' :
                           status === 'open' ? 'bg-blue-500/20 border border-blue-500/50 text-blue-400' :
                           status === 'escalated' ? 'bg-orange-500/20 border border-orange-500/50 text-orange-400' :
-                          'bg-gradient-to-r from-blue-500/20 to-purple-500/20 border border-blue-500/50 text-blue-400'
-                        : 'bg-slate-800/50 border border-slate-600 text-slate-400 hover:border-slate-500'
+                          'bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 border border-[#FF3B3B]/50 text-[#FF5A5A]'
+                        : 'bg-gray-800/50 border border-gray-700 text-[#F5F5F5] hover:border-gray-600'
                     }`}
                   >
                     {status.charAt(0).toUpperCase() + status.slice(1)}
@@ -257,27 +257,27 @@ export default function ConversationsPage() {
                 {loading ? (
                   <div className="space-y-3">
                     {[1, 2, 3].map((i) => (
-                      <div key={i} className="animate-pulse flex items-center gap-3 p-3 rounded-xl bg-slate-800/50">
-                        <div className="w-10 h-10 bg-slate-700 rounded-full"></div>
+                      <div key={i} className="animate-pulse flex items-center gap-3 p-3 rounded-xl bg-gray-800/50">
+                        <div className="w-10 h-10 bg-gray-700 rounded-full"></div>
                         <div className="flex-1 space-y-2">
-                          <div className="h-4 bg-slate-700 rounded w-3/4"></div>
-                          <div className="h-3 bg-slate-700 rounded w-1/2"></div>
+                          <div className="h-4 bg-gray-700 rounded w-3/4"></div>
+                          <div className="h-3 bg-gray-700 rounded w-1/2"></div>
                         </div>
                       </div>
                     ))}
                   </div>
                 ) : filteredConversations.length === 0 ? (
                   <div className="text-center py-8">
-                    <MessageCircle className="w-12 h-12 text-slate-600 mx-auto mb-4" />
+                    <MessageCircle className="w-12 h-12 text-gray-600 mx-auto mb-4" />
                     {conversations.length > 0 ? (
                       <>
-                        <p className="text-slate-500">No conversations match current filters</p>
-                        <p className="text-xs text-slate-600 mt-2">Try changing your search or filter criteria</p>
+                        <p className="text-[#F5F5F5]">No conversations match current filters</p>
+                        <p className="text-xs text-gray-500 mt-2">Try changing your search or filter criteria</p>
                       </>
                     ) : (
                       <>
-                        <p className="text-slate-500">No conversations found</p>
-                        <p className="text-xs text-slate-600 mt-2">Customer interactions will appear here as they occur</p>
+                        <p className="text-[#F5F5F5]">No conversations found</p>
+                        <p className="text-xs text-gray-500 mt-2">Customer interactions will appear here as they occur</p>
                       </>
                     )}
                   </div>
@@ -288,25 +288,25 @@ export default function ConversationsPage() {
                       onClick={() => setSelectedConversation(conversation)}
                       className={`p-3 sm:p-4 rounded-xl border cursor-pointer transition-all ${
                         selectedConversation?.id === conversation.id
-                          ? 'bg-slate-700/50 border-cyan-500/50 shadow-lg shadow-cyan-500/10'
-                          : 'bg-slate-800/50 border-slate-700 hover:border-slate-600'
+                          ? 'bg-gray-700/50 border-[#FF3B3B]/50 shadow-lg shadow-[#FF3B3B]/10'
+                          : 'bg-gray-800/50 border-gray-700 hover:border-gray-600'
                       }`}
                     >
                       <div className="flex items-start justify-between mb-2">
                         <div className="flex items-center gap-2 min-w-0 flex-1">
-                          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-r from-cyan-500/20 to-blue-500/20 flex items-center justify-center flex-shrink-0">
-                            <User className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400" />
+                          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 flex items-center justify-center flex-shrink-0">
+                            <User className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#FF5A5A]" />
                           </div>
                           <div className="min-w-0 flex-1">
-                            <p className="font-semibold text-slate-200 text-xs sm:text-sm truncate">{conversation.customer}</p>
-                            <p className="text-xs text-slate-500 truncate">{conversation.customerEmail}</p>
+                            <p className="font-semibold text-[#FFFFFF] text-xs sm:text-sm truncate">{conversation.customer}</p>
+                            <p className="text-xs text-[#F5F5F5] truncate">{conversation.customerEmail}</p>
                           </div>
                         </div>
                         <span className={`text-xs px-2 py-1 rounded-full flex-shrink-0 ml-2 ${getStatusColor(conversation.status)}`}>
                           {conversation.status}
                         </span>
                       </div>
-                      <p className="text-xs text-slate-400 mb-2 line-clamp-1">
+                      <p className="text-xs text-[#F5F5F5] mb-2 line-clamp-1">
                         {conversation.messagePreview}
                       </p>
                       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-2">
@@ -314,9 +314,9 @@ export default function ConversationsPage() {
                           <span className={`text-xs capitalize ${getSentimentColor(conversation.sentiment)}`}>
                             {conversation.sentiment >= 0.5 ? 'Positive' : conversation.sentiment >= 0 ? 'Neutral' : 'Negative'}
                           </span>
-                          <span className="text-xs text-slate-500 capitalize">{conversation.channel}</span>
+                          <span className="text-xs text-[#F5F5F5] capitalize">{conversation.channel}</span>
                         </div>
-                        <span className="text-xs text-slate-500">{formatDate(conversation.lastUpdated)}</span>
+                        <span className="text-xs text-[#F5F5F5]">{formatDate(conversation.lastUpdated)}</span>
                       </div>
                     </div>
                   ))
@@ -328,19 +328,19 @@ export default function ConversationsPage() {
           {/* Conversation Detail */}
           <div className="lg:w-2/3">
             {selectedConversation ? (
-              <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 h-[calc(100vh-120px)] flex flex-col">
+              <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 h-[calc(100vh-120px)] flex flex-col">
                 {/* Conversation Header */}
-                <div className="p-4 sm:p-5 md:p-6 border-b border-slate-700">
+                <div className="p-4 sm:p-5 md:p-6 border-b border-gray-800">
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-0">
                     <div className="min-w-0">
-                      <h2 className="text-lg sm:text-xl font-bold text-slate-200 truncate">{selectedConversation.customer}</h2>
-                      <p className="text-sm text-slate-500 truncate">{selectedConversation.customerEmail}</p>
+                      <h2 className="text-lg sm:text-xl font-bold text-[#FFFFFF] truncate">{selectedConversation.customer}</h2>
+                      <p className="text-sm text-[#F5F5F5] truncate">{selectedConversation.customerEmail}</p>
                     </div>
                     <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
                       <span className={`px-2 sm:px-3 py-1 rounded-full text-xs font-medium capitalize ${getStatusColor(selectedConversation.status)}`}>
                         {selectedConversation.status}
                       </span>
-                      <span className="text-xs sm:text-sm text-slate-500 capitalize">{selectedConversation.channel}</span>
+                      <span className="text-xs sm:text-sm text-[#F5F5F5] capitalize">{selectedConversation.channel}</span>
                     </div>
                   </div>
                 </div>
@@ -349,12 +349,12 @@ export default function ConversationsPage() {
                 <div className="flex-1 overflow-y-auto p-3 sm:p-4 md:p-6 space-y-3 sm:space-y-4">
                   {loadingDetail ? (
                     <div className="flex justify-center items-center h-full">
-                      <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-cyan-500"></div>
+                      <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[#FF3B3B]"></div>
                     </div>
                   ) : selectedConversation.messages.length === 0 ? (
                     <div className="text-center py-8">
-                      <MessageCircle className="w-12 h-12 text-slate-600 mx-auto mb-4" />
-                      <p className="text-slate-500">No messages in this conversation</p>
+                      <MessageCircle className="w-12 h-12 text-gray-600 mx-auto mb-4" />
+                      <p className="text-[#F5F5F5]">No messages in this conversation</p>
                     </div>
                   ) : (
                     selectedConversation.messages.map((message, index) => (
@@ -365,8 +365,8 @@ export default function ConversationsPage() {
                         <div
                           className={`max-w-[85%] sm:max-w-xs lg:max-w-md px-3 sm:px-4 py-2 sm:py-3 rounded-2xl ${
                             message.sender === 'customer'
-                              ? 'bg-slate-700/50 border border-slate-600 rounded-tl-none text-slate-200'
-                              : 'bg-gradient-to-r from-cyan-600/20 to-blue-600/20 border border-cyan-500/30 rounded-tr-none text-slate-200'
+                              ? 'bg-gray-700/50 border border-gray-600 rounded-tl-none text-[#FFFFFF]'
+                              : 'bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 border border-[#FF3B3B]/30 rounded-tr-none text-[#FFFFFF]'
                           }`}
                         >
                           <p className="text-xs sm:text-sm whitespace-pre-wrap break-words">{message.content}</p>
@@ -380,17 +380,17 @@ export default function ConversationsPage() {
                 </div>
 
                 {/* Reply Input - Disabled for demo since this is read-only view */}
-                <div className="p-3 sm:p-4 border-t border-slate-700 bg-slate-800/30">
+                <div className="p-3 sm:p-4 border-t border-gray-800 bg-gray-800/30">
                   <div className="flex items-center gap-2">
                     <input
                       type="text"
                       placeholder="Reply to customer (Demo mode - read only)"
                       disabled
-                      className="flex-1 px-3 sm:px-4 py-2 text-sm sm:text-base bg-slate-800/50 border border-slate-600 rounded-lg text-slate-200 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50"
+                      className="flex-1 px-3 sm:px-4 py-2 text-sm sm:text-base bg-gray-800/50 border border-gray-700 rounded-lg text-[#FFFFFF] placeholder-[#F5F5F5] focus:outline-none focus:ring-2 focus:ring-[#FF3B3B]/50 focus:border-[#FF3B3B]/50"
                     />
                     <button
                       disabled
-                      className="p-2 rounded-lg bg-slate-700 text-slate-500 cursor-not-allowed flex-shrink-0"
+                      className="p-2 rounded-lg bg-gray-700 text-[#F5F5F5] cursor-not-allowed flex-shrink-0"
                     >
                       <Send className="w-4 h-4 sm:w-5 sm:h-5" />
                     </button>
@@ -398,11 +398,11 @@ export default function ConversationsPage() {
                 </div>
               </div>
             ) : (
-              <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl sm:rounded-2xl border border-slate-700 h-[calc(100vh-120px)] flex items-center justify-center p-4">
+              <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-xl sm:rounded-2xl border border-[#FF3B3B]/30 h-[calc(100vh-120px)] flex items-center justify-center p-4">
                 <div className="text-center">
-                  <MessageCircle className="w-12 h-12 sm:w-16 sm:h-16 text-slate-600 mx-auto mb-4" />
-                  <h3 className="text-lg sm:text-xl font-semibold text-slate-300 mb-2">Select a conversation</h3>
-                  <p className="text-sm sm:text-base text-slate-500">Choose a conversation from the list to view details</p>
+                  <MessageCircle className="w-12 h-12 sm:w-16 sm:h-16 text-gray-600 mx-auto mb-4" />
+                  <h3 className="text-lg sm:text-xl font-semibold text-[#FFFFFF] mb-2">Select a conversation</h3>
+                  <p className="text-sm sm:text-base text-[#F5F5F5]">Choose a conversation from the list to view details</p>
                 </div>
               </div>
             )}
@@ -410,20 +410,20 @@ export default function ConversationsPage() {
         </div>
 
         {/* Footer */}
-        <div className="max-w-6xl mx-auto mt-20 pt-12 border-t border-slate-700">
+        <div className="max-w-6xl mx-auto mt-20 pt-12 border-t border-gray-800">
           <div className="text-center">
-            <div className="inline-flex items-center gap-3 mb-6 px-6 py-3 rounded-full bg-gradient-to-r from-slate-800 to-slate-900 border border-slate-600 hover:shadow-2xl hover:shadow-cyan-500/20 transition-all duration-300">
-              <div className="p-2 rounded-full bg-gradient-to-r from-cyan-500/20 to-blue-500/20 border border-cyan-500/30 hover:scale-110 transition-transform duration-300">
-                <MessageCircle className="w-5 h-5 text-cyan-400" />
+            <div className="inline-flex items-center gap-3 mb-6 px-6 py-3 rounded-full bg-gradient-to-r from-gray-900 to-black border border-[#FF3B3B]/30 hover:shadow-2xl hover:shadow-[#FF3B3B]/20 transition-all duration-300">
+              <div className="p-2 rounded-full bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 border border-[#FF3B3B]/30 hover:scale-110 transition-transform duration-300">
+                <MessageCircle className="w-5 h-5 text-[#FF5A5A]" />
               </div>
-              <span className="text-slate-200 text-lg font-semibold hover:text-cyan-400 transition-colors">Conversation History</span>
+              <span className="text-[#FFFFFF] text-lg font-semibold hover:text-[#FF5A5A] transition-colors">Conversation History</span>
             </div>
-            <p className="text-slate-400 text-sm max-w-2xl mx-auto mb-8 hover:text-slate-300 transition-colors">
+            <p className="text-[#F5F5F5] text-sm max-w-2xl mx-auto mb-8 hover:text-[#FFFFFF] transition-colors">
               Complete visibility into all customer interactions. Track AI agent performance and conversation outcomes.
             </p>
-            <div className="border-t border-slate-700 pt-8">
-              <p className="text-slate-500 text-sm hover:text-slate-400 transition-colors">
-                © 2026 TaskFlow AI Conversation Tracker. Built for the CRM Digital FTE Factory Final Hackathon 5.
+            <div className="border-t border-gray-800 pt-8">
+              <p className="text-[#F5F5F5] text-sm hover:text-[#FFFFFF] transition-colors">
+                © 2026 Apex Support Conversation Tracker. Built for the CRM Digital FTE Factory Final Hackathon 5.
               </p>
             </div>
           </div>

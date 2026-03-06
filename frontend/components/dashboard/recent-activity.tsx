@@ -49,21 +49,21 @@ export function RecentActivity({ activities, loading }: RecentActivityProps) {
 
   if (loading) {
     return (
-      <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 p-6">
+      <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-2xl border border-[#FF3B3B]/30 p-6">
         <div className="flex items-center gap-3 mb-6">
-          <div className="p-2 rounded-full bg-slate-700">
-            <Clock className="w-5 h-5 text-slate-400" />
+          <div className="p-2 rounded-full bg-[#FF3B3B]/20">
+            <Clock className="w-5 h-5 text-[#FF5A5A]" />
           </div>
-          <h3 className="text-lg font-semibold text-slate-200">Recent Activity</h3>
+          <h3 className="text-lg font-semibold text-[#FFFFFF]">Recent Activity</h3>
         </div>
         <div className="space-y-4">
           {[1, 2, 3].map((i) => (
-            <div key={i} className="animate-pulse flex items-center gap-4 p-4 rounded-xl bg-slate-800/50">
-              <div className="w-12 h-12 bg-slate-700 rounded-full"></div>
+            <div key={i} className="animate-pulse flex items-center gap-4 p-4 rounded-xl bg-gray-800/50">
+              <div className="w-12 h-12 bg-gray-700 rounded-full"></div>
               <div className="flex-1 space-y-2">
-                <div className="h-4 bg-slate-700 rounded w-1/4"></div>
-                <div className="h-3 bg-slate-700 rounded w-1/2"></div>
-                <div className="h-3 bg-slate-700 rounded w-1/3"></div>
+                <div className="h-4 bg-gray-700 rounded w-1/4"></div>
+                <div className="h-3 bg-gray-700 rounded w-1/2"></div>
+                <div className="h-3 bg-gray-700 rounded w-1/3"></div>
               </div>
             </div>
           ))}
@@ -74,25 +74,25 @@ export function RecentActivity({ activities, loading }: RecentActivityProps) {
 
   if (activities.length === 0) {
     return (
-      <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 p-12 text-center relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-32 h-32 bg-slate-700/20 rounded-full -translate-y-16 translate-x-16"></div>
-        <div className="absolute bottom-0 left-0 w-24 h-24 bg-slate-700/20 rounded-full translate-y-12 -translate-x-12"></div>
+      <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-2xl border border-[#FF3B3B]/30 p-12 text-center relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-32 h-32 bg-[#FF3B3B]/10 rounded-full -translate-y-16 translate-x-16"></div>
+        <div className="absolute bottom-0 left-0 w-24 h-24 bg-[#FF5A5A]/10 rounded-full translate-y-12 -translate-x-12"></div>
         <div className="relative z-10">
-          <Clock className="w-12 h-12 text-slate-600 mx-auto mb-4" />
-          <h3 className="text-lg font-semibold text-slate-300 mb-2">No Recent Activity</h3>
-          <p className="text-slate-500">When customers interact with your support, they'll appear here.</p>
+          <Clock className="w-12 h-12 text-gray-600 mx-auto mb-4" />
+          <h3 className="text-lg font-semibold text-[#F5F5F5] mb-2">No Recent Activity</h3>
+          <p className="text-[#F5F5F5]">When customers interact with your support, they'll appear here.</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 p-6">
+    <div className="bg-gradient-to-br from-gray-900/80 to-black rounded-2xl border border-[#FF3B3B]/30 p-6">
       <div className="flex items-center gap-3 mb-6">
-        <div className="p-2 rounded-full bg-gradient-to-r from-blue-500/20 to-purple-500/20 backdrop-blur-sm border border-blue-500/30">
-          <Clock className="w-5 h-5 text-blue-400" />
+        <div className="p-2 rounded-full bg-gradient-to-r from-[#FF3B3B]/20 to-[#FF5A5A]/20 backdrop-blur-sm border border-[#FF3B3B]/30">
+          <Clock className="w-5 h-5 text-[#FF5A5A]" />
         </div>
-        <h3 className="text-xl font-bold bg-gradient-to-r from-slate-100 to-slate-300 bg-clip-text text-transparent">
+        <h3 className="text-xl font-bold bg-gradient-to-r from-[#FFFFFF] to-[#F5F5F5] bg-clip-text text-transparent">
           Recent Activity
         </h3>
       </div>
@@ -100,12 +100,12 @@ export function RecentActivity({ activities, loading }: RecentActivityProps) {
       <div className="space-y-4">
         {activities.map((activity, index) => {
           const Icon = channelIcons[activity.channel as keyof typeof channelIcons] || Globe;
-          const channelColor = channelColors[activity.channel as keyof typeof channelColors] || "bg-slate-700 text-slate-400 border-slate-600";
+          const channelColor = channelColors[activity.channel as keyof typeof channelColors] || "bg-gray-700 text-[#F5F5F5] border-gray-600";
 
           return (
             <div
               key={`${activity.id}-${index}`}
-              className="group p-3 sm:p-4 rounded-xl bg-slate-800/50 border border-slate-700 hover:border-slate-600 hover:shadow-lg hover:shadow-slate-800/50 transition-all duration-300"
+              className="group p-3 sm:p-4 rounded-xl bg-gray-800/50 border border-gray-700 hover:border-[#FF3B3B]/50 hover:shadow-lg hover:shadow-[#FF3B3B]/20 transition-all duration-300"
             >
               <div className="flex items-start gap-3 sm:gap-4">
                 {/* Circular channel indicator */}
@@ -119,15 +119,15 @@ export function RecentActivity({ activities, loading }: RecentActivityProps) {
                 <div className="flex-1 min-w-0">
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-2 mb-2">
                     <div className="flex items-center gap-2 min-w-0">
-                      <User className="w-4 h-4 text-slate-500 flex-shrink-0" />
-                      <p className="text-sm font-semibold text-slate-200 truncate">
+                      <User className="w-4 h-4 text-[#F5F5F5] flex-shrink-0" />
+                      <p className="text-sm font-semibold text-[#FFFFFF] truncate">
                         {activity.customer}
                       </p>
                     </div>
-                    <span className="text-xs text-slate-500 flex-shrink-0">{activity.time}</span>
+                    <span className="text-xs text-[#F5F5F5] flex-shrink-0">{activity.time}</span>
                   </div>
 
-                  <p className="text-sm text-slate-300 mb-3 line-clamp-2">
+                  <p className="text-sm text-[#F5F5F5] mb-3 line-clamp-2">
                     {activity.message}
                   </p>
 
@@ -142,7 +142,7 @@ export function RecentActivity({ activities, loading }: RecentActivityProps) {
                     </div>
 
                     {/* Channel indicator */}
-                    <span className="text-xs text-slate-500 capitalize">
+                    <span className="text-xs text-[#F5F5F5] capitalize">
                       via {activity.channel}
                     </span>
 
@@ -152,7 +152,7 @@ export function RecentActivity({ activities, loading }: RecentActivityProps) {
                       activity.status === 'open' ? 'text-blue-400 bg-blue-500/20' :
                       activity.status === 'resolved' ? 'text-green-400 bg-green-500/20' :
                       activity.status === 'escalated' ? 'text-orange-400 bg-orange-500/20' :
-                      'text-slate-400 bg-slate-600/20'
+                      'text-[#F5F5F5] bg-gray-600/20'
                     )}>
                       {activity.status}
                     </span>
